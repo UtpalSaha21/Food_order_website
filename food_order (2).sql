@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Aug 16, 2025 at 02:28 PM
+-- Generation Time: Aug 16, 2025 at 04:03 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -39,10 +39,7 @@ CREATE TABLE `admin` (
 --
 
 INSERT INTO `admin` (`id`, `full_name`, `user_name`, `password`) VALUES
-(7, 'Utpal Saha', 'utpal', '315eb115d98fcbad39ffc5edebd669c9'),
-(15, 'komla', 'ks', '25d55ad283aa400af464c76d713c07ad'),
-(17, 'administrator', 'admin', '21232f297a57a5a743894a0e4a801fc3'),
-(21, 'prianka ', 'komla', '21232f297a57a5a743894a0e4a801fc3');
+(17, 'administrator', 'admin', '21232f297a57a5a743894a0e4a801fc3');
 
 -- --------------------------------------------------------
 
@@ -65,8 +62,7 @@ CREATE TABLE `category` (
 INSERT INTO `category` (`id`, `title`, `image_name`, `featured`, `active`) VALUES
 (3, 'Pizza', 'Food_Category_304.jpg', 'yes', 'yes'),
 (5, 'Burger', 'Food_Category_806.jpg', 'yes', 'yes'),
-(6, 'MoMo', 'Food_Category_762.jpg', 'yes', 'yes'),
-(7, 'komla', 'Food_Category_764.jpg', 'yes', 'yes');
+(6, 'MoMo', 'Food_Category_762.jpg', 'yes', 'yes');
 
 -- --------------------------------------------------------
 
@@ -124,9 +120,10 @@ INSERT INTO `tbl_order` (`id`, `food`, `price`, `qty`, `total`, `order_date`, `s
 (3, 'Chiken Pizza', 7.99, 3, 23.97, '2025-08-15 07:03:25', 'Delivered', 'rtrfdg', '65675754754', 'dgfgfg@gfhfg.hjm', 'dgdhfdh'),
 (4, 'Chiken Burger', 3.00, 3, 9.00, '2025-08-15 07:06:02', 'Delivered', 'utpal', '42342345435', 'ddgfgh@dgd.com', 'gjfdjhfdh'),
 (5, 'Chiken Pizza', 7.99, 1, 7.99, '2025-08-15 07:09:47', 'Delivered', 'Utpal Saha', '01923347708', 'tilay82907@exweme.com', 'jgjjfdj'),
-(6, 'chiken Momo', 3.00, 1, 3.00, '2025-08-15 07:10:13', 'Cancelled', 'dele', '42342345435', 'km4@gmao.com', 'dgdgd'),
+(6, 'chiken Momo', 3.00, 12, 36.00, '2025-08-15 07:10:13', 'Cancelled', 'delew', '42342345434', 'km4@gmao.comq', 'dgdgdw'),
 (7, 'chiken Momo', 3.00, 3, 9.00, '2025-08-15 07:10:55', 'Delivered', 'abs', '01923347708', 'km4@gmao.com', 'dgdgdg'),
-(8, 'Chiken Burger', 3.00, 1, 3.00, '2025-08-15 07:13:12', 'On Delivery', 'dfgdg', '65675754754', 'dfdgd@gm.com', 'fbfdhdfs');
+(8, 'Chiken Burger', 3.00, 1, 3.00, '2025-08-15 07:13:12', 'On Delivery', 'dfgdg', '65675754754', 'dfdgd@gm.com', 'fbfdhdfs'),
+(9, 'Chiken Burger', 3.00, 2, 6.00, '2025-08-16 03:39:24', 'Ordered', 'test', '121232432', 'test@g.com', 'fsfsfsf');
 
 --
 -- Indexes for dumped tables
@@ -164,25 +161,25 @@ ALTER TABLE `tbl_order`
 -- AUTO_INCREMENT for table `admin`
 --
 ALTER TABLE `admin`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
 
 --
 -- AUTO_INCREMENT for table `category`
 --
 ALTER TABLE `category`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
 -- AUTO_INCREMENT for table `food`
 --
 ALTER TABLE `food`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
 
 --
 -- AUTO_INCREMENT for table `tbl_order`
 --
 ALTER TABLE `tbl_order`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

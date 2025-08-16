@@ -112,15 +112,15 @@
                 {
                     $id = $_POST['id'];
                     $price = $_POST['price'];
-                    $qty = mysqli_real_escape_string($_POST['qty']);
+                    $qty = mysqli_real_escape_string($conn,$_POST['qty']);
 
                     $total = $price * $qty;
                     
                     $status = $_POST['status'];
-                    $customer_name = mysqli_real_escape_string($_POST['customer_name']);
-                    $customer_contact = mysqli_real_escape_string($_POST['customer_contact']);
-                    $customer_email = mysqli_real_escape_string($_POST['customer_email']);
-                    $customer_address = mysqli_real_escape_string($_POST['customer_address']);
+                    $customer_name = mysqli_real_escape_string($conn,$_POST['customer_name']);
+                    $customer_contact = mysqli_real_escape_string($conn,$_POST['customer_contact']);
+                    $customer_email = mysqli_real_escape_string($conn,$_POST['customer_email']);
+                    $customer_address = mysqli_real_escape_string($conn,$_POST['customer_address']);
 
                     $sql2 = "UPDATE tbl_order SET
                     qty = $qty,

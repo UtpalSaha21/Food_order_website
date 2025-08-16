@@ -57,8 +57,8 @@ if(isset($_POST['submit']))
 {
     //button clicked
     //get the data from [FROM]
-    $full_name = mysqli_real_escape_string($_POST['full_name']);
-    $username = mysqli_real_escape_string($_POST['username']);
+    $full_name = mysqli_real_escape_string($conn,$_POST['full_name']);
+    $username = mysqli_real_escape_string($conn,$_POST['username']);
     $password = md5($_POST['password']); //pass encryption by md5
     
     //SQL wuery to save the data into database

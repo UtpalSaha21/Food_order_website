@@ -70,8 +70,8 @@
         //echo "button clicked";
         //get all the values from (form)
         $id = $_POST['id'];
-        $full_name = mysqli_real_escape_string($_POST['full_name']);
-        $username = mysqli_real_escape_string($_POST['username']);
+        $full_name = mysqli_real_escape_string($conn,$_POST['full_name']);
+        $username = mysqli_real_escape_string($conn,$_POST['username']);
 
         //create a sql query to update admin
         $sql = "UPDATE admin SET

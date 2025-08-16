@@ -121,9 +121,9 @@
             {
                 //add the food in database
                 //1.get the data from Form
-                $title = mysqli_real_escape_string($_POST['title']);
-                $description = mysqli_real_escape_string($_POST['description']);
-                $price = mysqli_real_escape_string($_POST['price']);
+                $title = mysqli_real_escape_string($conn,$_POST['title']);
+                $description = mysqli_real_escape_string($conn,$_POST['description']);
+                $price = mysqli_real_escape_string($conn,$_POST['price']);
                 $category = $_POST['category'];
 
                 //check whether radio button is checked or not

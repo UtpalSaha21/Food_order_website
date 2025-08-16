@@ -117,7 +117,7 @@
             {
                 //get all the values from [FORM]
                 $id = $_POST['id'];
-                $title = mysqli_real_escape_string($_POST['title']);
+                $title = mysqli_real_escape_string($conn,$_POST['title']);
                 $current_image = $_POST['current_image'];
                 $featured = $_POST['featured'];
                 $active = $_POST['active'];

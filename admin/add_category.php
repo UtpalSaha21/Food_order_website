@@ -64,7 +64,7 @@
         if(isset($_POST['submit']))
         {
             //get the data from category Form
-            $title = mysqli_real_escape_string($_POST['title']);
+            $title = mysqli_real_escape_string($conn,$_POST['title']);
             //For radio input.we need to check whether the button is selected or not
             if(isset($_POST['featured']))
             {

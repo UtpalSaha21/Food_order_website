@@ -87,16 +87,16 @@
             <?php
                 if(isset($_POST['submit']))
                 {
-                    $food = mysqli_real_escape_string($_POST['food']);
-                    $price = mysqli_real_escape_string($_POST['price']);
-                    $qty = mysqli_real_escape_string($_POST['qty']);
+                    $food = mysqli_real_escape_string($conn,$_POST['food']);
+                    $price = mysqli_real_escape_string($conn,$_POST['price']);
+                    $qty = mysqli_real_escape_string($conn,$_POST['qty']);
                     $total = $price * $qty;
                     $order_date = date("y-m-d h:i:sa");
                     $status = "Ordered";
-                    $customer_name = mysqli_real_escape_string($_POST['full_name']);
-                    $customer_contact = mysqli_real_escape_string($_POST['contact']);
-                    $customer_email = mysqli_real_escape_string($_POST['email']);
-                    $customer_address = mysqli_real_escape_string($_POST['address']);
+                    $customer_name = mysqli_real_escape_string($conn,$_POST['full_name']);
+                    $customer_contact = mysqli_real_escape_string($conn,$_POST['contact']);
+                    $customer_email = mysqli_real_escape_string($conn,$_POST['email']);
+                    $customer_address = mysqli_real_escape_string($conn,$_POST['address']);
 
                     //save data in database
                     $sql2 = "INSERT INTO tbl_order SET
